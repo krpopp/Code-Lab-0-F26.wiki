@@ -5,7 +5,7 @@
 
 ***
 
-# [Syllabus](https://docs.google.com/document/d/1E7f_WO4sXrl_8A38Ok1wmKviyB1tAAOXVudTC3gr0D8/edit?usp=sharing)
+## [Syllabus](https://docs.google.com/document/d/1E7f_WO4sXrl_8A38Ok1wmKviyB1tAAOXVudTC3gr0D8/edit?usp=sharing)
 
 ### tl;dr policies:
 * Attendance
