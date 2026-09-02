@@ -1,5 +1,5 @@
 # Week 0: September 3
-## Topic: Hello GameMaker!
+### Topic: Hello GameMaker!
 * Sprites
 * Rooms
 * Objects + Instances
@@ -12,8 +12,8 @@
 
 ***
 
-## [Syllabus](https://docs.google.com/document/d/1E7f_WO4sXrl_8A38Ok1wmKviyB1tAAOXVudTC3gr0D8/edit?usp=sharing)
-## [Resources](https://github.com/krpopp/Code-Lab-0-F26/wiki/Resources)
+### [Syllabus](https://docs.google.com/document/d/1E7f_WO4sXrl_8A38Ok1wmKviyB1tAAOXVudTC3gr0D8/edit?usp=sharing)
+### [Resources](https://github.com/krpopp/Code-Lab-0-F26/wiki/Resources)
 
 ### tl;dr policies:
 * Attendance
