@@ -24,4 +24,4 @@ Your game must include the following features:
 * The start and end screens should not show any game elements (aka: the player and the hazards) 
 
 ## Turning it in:
-Send me your game's YYZ (we'll go over this on 9/10
+Send me your game's YYZ (we'll go over this on 9/10)
