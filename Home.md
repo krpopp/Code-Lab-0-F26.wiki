@@ -1,4 +1,11 @@
 # Week 0: September 3
+## Topic: Hello GameMaker!
+* Sprites
+* Rooms
+* Objects + Instances
+* Events
+* Keyboard Input
+* Create, Step, Draw
 
 ### Due next week:
 * [Dodging Game](https://github.com/krpopp/Code-Lab-0-F26/wiki/Game-1:-GM-Dodger)
@@ -6,6 +13,7 @@
 ***
 
 ## [Syllabus](https://docs.google.com/document/d/1E7f_WO4sXrl_8A38Ok1wmKviyB1tAAOXVudTC3gr0D8/edit?usp=sharing)
+## [Resources](https://github.com/krpopp/Code-Lab-0-F26/wiki/Resources)
 
 ### tl;dr policies:
 * Attendance
