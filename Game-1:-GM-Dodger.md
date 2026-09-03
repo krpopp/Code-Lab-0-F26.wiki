@@ -4,7 +4,7 @@ Create a dodging game in GameMaker.
 
 Your game must include the following features:
 * The player should be able to move the character around in four directions.
-* There should be a hazard that restarts the game if the player overlaps with it.
+* There should be a hazard that resets the player's position if the player overlaps with it.
 * The hazard should move around on the screen. when the hazard moves off the screen then it should return to its starting position.
 
 ## Grade Ranks:
