@@ -11,7 +11,7 @@ Your game must include the following features:
 ### 8 : Basic
 * Includes all the features outlined in the prompt.
 
-### 9 : Varying Velocities
+### 9 : Game Over
 * Include a timer that increments down.
 * The game ends and the player wins when the timer reaches 0.
 * The end screen says "Game Over!"
