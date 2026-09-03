@@ -3,9 +3,9 @@
 * Sprites
 * Rooms
 * Objects + Instances
-* Events
-* Keyboard Input
 * Create, Step, Draw
+* Keyboard Input
+* Events
 
 ### Due next week:
 * [Dodging Game](https://github.com/krpopp/Code-Lab-0-F26/wiki/Game-1:-GM-Dodger)
