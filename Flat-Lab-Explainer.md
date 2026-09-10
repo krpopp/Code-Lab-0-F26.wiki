@@ -12,7 +12,9 @@
 
 I drew 3 sprites: spr_karina_forward, spr_karina_side, and spr_karina_behind. Each sprite has 3 frames: both legs on the ground, one leg up, the opposite leg up.
 
+
 <img width="683" height="69" alt="Screenshot 2026-09-10 at 5 50 38 PM" src="https://github.com/user-attachments/assets/75dda962-140e-4a88-9090-9c2d448aa88a" />
+
 
 For each direction my player can go, I have to code the logic for which animation to play (or not play, if the player is stationary). 
 
