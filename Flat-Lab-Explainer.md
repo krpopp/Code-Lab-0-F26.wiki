@@ -3,7 +3,7 @@
 ### Useful built-in instance variables:
 * [sprite_index](https://manual.gamemaker.io/lts/en/GameMaker_Language/GML_Reference/Asset_Management/Sprites/Sprite_Instance_Variables/sprite_index.htm): Refers to the object's sprite FILE (the image in the asset folder)
 * [image_index](https://manual.gamemaker.io/lts/en/GameMaker_Language/GML_Reference/Asset_Management/Sprites/Sprite_Instance_Variables/image_index.htm): Refers to the individual frame WITHIN a sprite file (0 meaning the first frame, 1 meaning the second frame, etc.)
-* [image_speed](https://manual.gamemaker.io/lts/en/GameMaker_Language/GML_Reference/Asset_Management/Sprites/Sprite_Instance_Variables/image_speed.htm): Refers to the speed GameMaker runs a sprite's animation, as a multiplier (0 means do no run; 1 means run at the FPS set in the sprite's file; 2 means double the FPS in the sprite's file)
+* [image_speed](https://manual.gamemaker.io/lts/en/GameMaker_Language/GML_Reference/Asset_Management/Sprites/Sprite_Instance_Variables/image_speed.htm): Refers to the speed GameMaker runs a sprite's animation, as a multiplier (0 means do not run; 1 means run at the FPS set in the sprite's file; 2 means double the FPS in the sprite's file)
 * [image_xscale](https://manual.gamemaker.io/lts/en/GameMaker_Language/GML_Reference/Asset_Management/Sprites/Sprite_Instance_Variables/image_xscale.htm): Refers to the horizontal scale of the object's image. A negative scale flips the image.
 
 <img width="1032" height="606" alt="Screenshot 2026-09-10 at 6 00 30 PM" src="https://github.com/user-attachments/assets/63aec2ee-8a7f-4a9d-9a96-84014d53629e" />
