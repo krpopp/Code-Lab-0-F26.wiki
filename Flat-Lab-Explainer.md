@@ -30,6 +30,7 @@ If the player isn't moving, I set the image_index to 0 since that's the standing
 
 I want the sound "hi" to play whenever I overlap with a student. But if I just play the sound like this:
 <img width="787" height="198" alt="Screenshot 2026-09-10 at 6 06 24 PM" src="https://github.com/user-attachments/assets/a06df6bd-e6cc-49e5-9ca2-ab7e7a1ec6b2" />
+
 The "hi" sound will play continuously. This is because our overlap code is in the step event, which runs every frame. The result is that as long as I'm overlapping with a student, the condition is met so GameMaker keeps playing the sound clip.
 
 To fix this, I made an instance variable called player_hi_sound. This will track when I play the "hi" audio after overlapping with a student for the first time.
