@@ -24,3 +24,36 @@ For left and right, I also have to make sure the player is facing the correct di
 
 If the player isn't moving, I set the image_index to 0 since that's the standing still sprite for each animation I drew. I also turn off the animation by making its speed 0.
 
+## Triggering Overlap Effects Once
+
+I want the sound "hi" to play whenever I overlap with a student. But if I just play the sound like this:
+<img width="787" height="198" alt="Screenshot 2026-09-10 at 6 06 24 PM" src="https://github.com/user-attachments/assets/a06df6bd-e6cc-49e5-9ca2-ab7e7a1ec6b2" />
+The "hi" sound will play continuously. This is because our overlap code is in the step event, which runs every frame. The result is that as long as I'm overlapping with a student, the condition is met so GameMaker keeps playing the sound clip.
+
+To fix this, I made an instance variable called player_hi_sound. This will track when I play the "hi" audio after overlapping with a student for the first time.
+
+<img width="465" height="75" alt="Screenshot 2026-09-10 at 6 08 40 PM" src="https://github.com/user-attachments/assets/302a660d-3394-4272-841b-64fdcad7c103" />
+
+Then in step, I declare a local variable called _hit, set to false. This will track if I'm overlapping with a student this frame. (And remember, step runs every frame so _hit begins each frame as false.)
+
+If I'm overlapping with a student, _hit will flip to true.
+
+If the "hi" sound hasn't played for this overlap, it'll play and then set played_hi_sound to true since I've now played the "hi" sound for this overlap.
+
+<img width="795" height="167" alt="Screenshot 2026-09-10 at 6 12 38 PM" src="https://github.com/user-attachments/assets/6c998b13-3a3d-4095-bd6f-d5449b4ee78f" />
+
+After setting the variable that tells me if I'm overlapping with a student or not, I check that variable. If I didn't hit a student, I reset the played_hi_sound to false. This means that the next time I overlap with a student I can play the sound again.
+
+## Parents and Children
+
+<img width="595" height="611" alt="Screenshot 2026-09-10 at 6 20 28 PM" src="https://github.com/user-attachments/assets/a7010051-bbc6-4c01-88e4-bd3435d76da3" />
+
+In a game, you'll often have lots of objects which are _almost_ identical, like enemies that behave the same way but have different sprites. Your instinct might be to make duplicate objects or to copy paste code. In GameMaker, we can use the parent-child feature to inherent code.
+
+In Flat Lab, all my student objects do the same thing: they stand there and the player says hi to them when they overlap. The only difference between students is their sprites. Think of how complicated the above audio code would be if I had to write a separate if statement for each student just to play the same "hi" sound!
+
+But because I made each individual student a child of the parent obj_student, checking obj_student alone with detect overlap with all children.
+
+
+
+
