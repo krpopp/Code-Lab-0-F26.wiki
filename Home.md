@@ -1,14 +1,20 @@
-# Week 0: September 3
-### Topic: Hello GameMaker!
-* Sprites
-* Rooms
-* Objects + Instances
-* Create, Step, Draw
-* Keyboard Input
-* Events
+# Week 1: September 10
+### Topic: More GameMaker!
+* Other input
+* Camera
+* Instances
+* Place_meeting and Instance_place
+* Audio
+* Timers and Alarms
+* Animation logic
+* Tiling
+
+
+### Due today:
+* [Dodging Game](https://github.com/krpopp/Code-Lab-0-F26/wiki/Game-1:-GM-Dodger)
 
 ### Due next week:
-* [Dodging Game](https://github.com/krpopp/Code-Lab-0-F26/wiki/Game-1:-GM-Dodger)
+* Nothing
 
 ***
 
