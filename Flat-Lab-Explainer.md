@@ -20,6 +20,8 @@ For each input, I set the sprite_index (that's the object's actual image file) t
 
 For left and right, I also have to make sure the player is facing the correct direction. By setting image_xscale to -1, I can flip the image to the opposite of how I drew it.
 
+Note: I also set the origin of player's sprite to middle center to get a clean "flip". Because spites draw based on their origin point, if my origin is the top left, the sprite flips on that top left point, making my player look like they teleported!
+
 <img width="576" height="61" alt="Screenshot 2026-09-10 at 5 59 04 PM" src="https://github.com/user-attachments/assets/5b7361dd-5546-437f-9f30-abd63b84a568" />
 
 If the player isn't moving, I set the image_index to 0 since that's the standing still sprite for each animation I drew. I also turn off the animation by making its speed 0.
