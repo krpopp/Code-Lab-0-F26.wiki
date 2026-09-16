@@ -1,17 +1,17 @@
-# Week 1: September 10
-### Topic: More GameMaker!
-* Other input
-* Camera
-* Instances
-* Place_meeting and Instance_place
-* Audio
-* Timers and Alarms
-* Animation logic
-* Tiling
-
+# Week 2: September 17
+### Topic: Hello Unity!
+* Gamemaker postmortem 
+* Unity 
+  * Unity hub
+  * The editor
+  * Game objects
+  * Lights
+  * Cameras
+  * … action? (C#)
+* Homework
 
 ### Due today:
-* [Dodging Game](https://github.com/krpopp/Code-Lab-0-F26/wiki/Game-1:-GM-Dodger)
+* Nothing
 
 ### Due next week:
 * Nothing
