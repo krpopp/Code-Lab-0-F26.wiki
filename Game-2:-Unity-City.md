@@ -7,9 +7,9 @@ Your scene must include the following features:
   * Use only Unity primitives (cubes, spheres, capsules, etc.). No imported meshes.
 * At least 5 light game objects
 * At least 5 imported textures applied to the various game objects in your scene
-* The camera object should be rotated and placed with visual composition in mind (aka: the game tab should be like a snapshot of your city)
+* The camera object should be rotated and placed with visual composition in mind (aka: the game view should be like a snapshot of your city)
 
-## Grade Ranks:
+## Grade Ranks
 ### 8 : Basic
 * Includes all the features outlined in the prompt.
 
