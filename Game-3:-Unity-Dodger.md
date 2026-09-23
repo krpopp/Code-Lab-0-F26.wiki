@@ -24,4 +24,4 @@ Your game must include the following features:
 * When the player presses the space bar, the game should restart. The end screen should have instructions for this.
 
 ## Turning it in:
-Send me your game's YYZ (we'll go over this on 9/10)
+[Game 3 Form](https://docs.google.com/forms/d/e/1FAIpQLSeOCbMiS9lMDDI6xtROFpNmxPMwsK9GiWosbkkyzZaeSzQ6rg/viewform?usp=publish-editor)
