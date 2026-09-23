@@ -20,8 +20,8 @@ Your game must include the following features:
 ### 10 : Loop
 * Create a start screen that instructs the player on how to begin the game.
   * This screen should be a different [scene](https://docs.unity3d.com/6000.5/Documentation/ScriptReference/SceneManagement.SceneManager.html) from the game scene.
-* When the player presses the space bar, the game should start.
-* When the player presses the space bar, the game should restart. The end screen should have instructions for this.
+  * When the player presses the space bar, the game should start.
+* After game over, if the player presses the space bar the game should restart. The end screen should have instructions for this.
 
 ## Turning it in:
 [Game 3 Form](https://docs.google.com/forms/d/e/1FAIpQLSeOCbMiS9lMDDI6xtROFpNmxPMwsK9GiWosbkkyzZaeSzQ6rg/viewform?usp=publish-editor)
