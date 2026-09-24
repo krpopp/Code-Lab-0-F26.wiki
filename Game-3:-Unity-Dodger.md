@@ -12,12 +12,11 @@ Your game must include the following features:
 ### 8 : Basic
 * Includes all the features outlined in the prompt.
 
-### 9 : Game Over
-* Include a timer that increments down.
-* The game ends and the player wins when the timer reaches 0.
-* The end screen says "Game Over!"
+### 9 : Score
+* Include a score that increments every time the player reaches a certain area in the scene (for example, the top of the screen in [Space Race](https://www.youtube.com/watch?v=0eBUoY6W8BY)).
+* The score should be displayed somewhere on the screen.
 
-### 10 : Loop
+### 10 : Start and End Screen
 * Create a start screen that instructs the player on how to begin the game.
   * This screen should be a different [scene](https://docs.unity3d.com/6000.5/Documentation/ScriptReference/SceneManagement.SceneManager.html) from the game scene.
   * When the player presses the space bar, the game should start.
