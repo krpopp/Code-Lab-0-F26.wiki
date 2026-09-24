@@ -1,20 +1,18 @@
-# Week 2: September 17
-### Topic: Hello Unity!
-* Gamemaker postmortem 
+# Week 2: September 24
+### Topic: Space Race, Unity
+* Version Control
 * Unity 
-  * Unity hub
-  * The editor
-  * Game objects
-  * Lights
-  * Cameras
-  * … action? (C#)
+  * Input
+  * Transform position
+  * Triggers
+  * UI
 * Homework
 
 ### Due today:
-* Nothing
+* [Unity City](https://github.com/krpopp/Code-Lab-0-F26/wiki/Game-2:-Unity-City)
 
 ### Due next week:
-* [Unity City](https://github.com/krpopp/Code-Lab-0-F26/wiki/Game-2:-Unity-City)
+* [Unity Dodger](https://github.com/krpopp/Code-Lab-0-F26/wiki/Game-3:-Unity-Dodger)
 
 ***
 
