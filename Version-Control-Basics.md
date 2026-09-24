@@ -24,4 +24,6 @@ Upload the changed files to the remote repo.
 _You can also do this from Github Desktop, but I like to doing it from the website._
 
 Click "New" on the GitHub front page. 
+<img width="772" height="504" alt="Screenshot 2026-09-24 at 1 46 07 PM" src="https://github.com/user-attachments/assets/e24fc8a0-bee4-40c3-a798-9bf6422764db" />
+
 <img width="844" height="812" alt="Screenshot 2026-09-24 at 1 46 11 PM" src="https://github.com/user-attachments/assets/2b2fa48c-52ac-4a97-a6e5-1074e13c2b5b" />
