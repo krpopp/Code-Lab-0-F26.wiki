@@ -3,24 +3,30 @@
 Create a dodging game in Unity.
 
 Your game must include the following features:
-* The player should be able to move the character around in four directions.
-* There should be a hazard that resets the player's position if the player overlaps with it.
-* The hazard should move around on the screen. When the hazard moves off the screen then it should return to its starting position.
-* Sound effects when the player hits an obstacle.
+* The player should be able to move their character around in four directions.
+  * The player should not be able to leave the bounds of the camera.
+* There should hazards that reset the player's position if the player overlaps with them.
+  * Sound effects should play when the player hits a hazard.
+* You should have two different kinds of hazards:
+  * Some hazards should move in one direction and upon reaching an end point return to their starting position.
+  * Some hazards should move back and forth between two points.
+* Include a score that increments every time the player reaches a certain area in the scene (for example, the top of the screen in [Space Race](https://www.youtube.com/watch?v=0eBUoY6W8BY)).
+  * The score should be displayed somewhere on the screen.
 
 ## Grade Ranks:
 ### 8 : Basic
 * Includes all the features outlined in the prompt.
 
-### 9 : Score
-* Include a score that increments every time the player reaches a certain area in the scene (for example, the top of the screen in [Space Race](https://www.youtube.com/watch?v=0eBUoY6W8BY)).
-* The score should be displayed somewhere on the screen.
+### 9 : Power-up
+* Include a power up object in the scene.
+  * The power-up should increase the player's speed until the player either hits a hazard or reaches the scoring area.
+* On any given run, there should be only one instance of the power-up. 
+* The power-up should remove itself from the screen when the player touches it.
+* When the player reaches the scoring area, the power-up should go to a new, random position on the screen.
 
-### 10 : Start and End Screen
-* Create a start screen that instructs the player on how to begin the game.
-  * This screen should be a different [scene](https://docs.unity3d.com/6000.5/Documentation/ScriptReference/SceneManagement.SceneManager.html) from the game scene.
-  * When the player presses the space bar, the game should start.
-* After game over, if the player presses the space bar the game should restart. The end screen should have instructions for this.
+### 10 : Better Behavior
+* Include an extra hazard type that will follow the player if the player gets within a set distance of it.
+* If the hazard is following the player, but the player manages to either outrun it (reach a farther distance from it) or reach the score area, the hazard should go to a new, random position in the game area.
 
 ## Turning it in:
 [Game 3 Form](https://docs.google.com/forms/d/e/1FAIpQLSeOCbMiS9lMDDI6xtROFpNmxPMwsK9GiWosbkkyzZaeSzQ6rg/viewform?usp=publish-editor)
