@@ -10,8 +10,6 @@ Your game must include the following features:
 * You should have two different kinds of hazards:
   * Some hazards should move in one direction and upon reaching an end point return to their starting position.
   * Some hazards should move back and forth between two points.
-* Include a score that increments every time the player reaches a certain area in the scene (for example, the top of the screen in [Space Race](https://www.youtube.com/watch?v=0eBUoY6W8BY)).
-  * The score should be displayed somewhere on the screen.
 
 ## Grade Ranks:
 ### 8 : Basic
