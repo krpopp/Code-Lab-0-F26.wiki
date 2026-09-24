@@ -22,4 +22,4 @@ Your scene must include the following features:
 * The moving objects should go back and forth between two points in the city without ghosting into or colliding with any other objects in the scene.
 
 ## Turning it in:
-Give me your game's repository (we'll go over this in class 9/24)
+[Game 2 Form](https://docs.google.com/forms/d/e/1FAIpQLSeUhozPjx0paR1vRZTQ1LZGPn8wiM8xbmhK3Lj7DUgTZOR2kA/viewform?usp=dialog)
