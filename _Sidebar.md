@@ -10,3 +10,6 @@
 * [Game 3](https://github.com/krpopp/Code-Lab-0-F26/wiki/Game-3:-Unity-Dodger)
 
 ***
+
+### Resources
+* [Version Control Guide](https://github.com/krpopp/Code-Lab-0-F26/wiki/Version-Control-Basics)
