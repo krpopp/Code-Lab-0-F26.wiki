@@ -23,19 +23,14 @@ Upload the changed files to the remote repo.
 ### Making a repo
 _You can also do this from Github Desktop, but I like to doing it from the website._
 
-1. Create a new repo from the Github website. 
-<img width="349" height="203" alt="Screenshot 2026-09-25 at 5 12 21 PM" src="https://github.com/user-attachments/assets/ca043801-90c8-4fdd-9462-b6ed4c1d4775" />
-2. Add a name, if the repo is public or private and the Unity .gitignore
-<img width="898" height="789" alt="Screenshot 2026-09-25 at 5 12 41 PM" src="https://github.com/user-attachments/assets/64d7007f-cfaf-4258-bb2b-0c613e4671ea" />
-3. If your repo is private, add me (krpopp) as a collaborator)
-<img width="999" height="549" alt="Screenshot 2026-09-25 at 5 13 04 PM" src="https://github.com/user-attachments/assets/721f7440-1278-43ff-b78a-3bca3d759b0e" />
-4. Clone the project to a local repo on your computer. Make sure you know where you put the folder. Do not put the folder in a cloud synced folder or drive (ex: OneDrive or iCloud)
-<img width="954" height="778" alt="Screenshot 2026-09-25 at 5 13 21 PM" src="https://github.com/user-attachments/assets/5bb5afb5-fd30-4eb7-aa61-b3982f4b902d" />
-5. Put your project in the cloned folder. Going forward, only work in the new, version control enabled folder!
-<img width="695" height="398" alt="repo" src="https://github.com/user-attachments/assets/b615b882-7385-4912-be9e-b943838f5685" />
-6. Commit your project changes.
-<img width="1002" height="784" alt="Screenshot 2026-09-25 at 5 22 05 PM" src="https://github.com/user-attachments/assets/2e060bc0-ac8d-4aef-85de-62d6180797ea" />
-7. Push your project changes.
-<img width="947" height="327" alt="Screenshot 2026-09-25 at 5 22 10 PM" src="https://github.com/user-attachments/assets/eae88a26-0296-420f-926e-030d3e706eb2" />
-8. You should be able to see your project files in the remote repo. This URL is what you send me.
-<img width="1018" height="518" alt="Screenshot 2026-09-25 at 5 22 20 PM" src="https://github.com/user-attachments/assets/8be1eac6-9156-4f5e-92fc-98640cbd92a5" />
+| Step | Screenshot |
+| ------------- | ------------- |
+| Create a new repo from the Github website.  | <img width="349" height="203" alt="Screenshot 2026-09-25 at 5 12 21 PM" src="https://github.com/user-attachments/assets/ca043801-90c8-4fdd-9462-b6ed4c1d4775" />  |
+| Add a name, if the repo is public or private and the Unity .gitignore  | <img width="898" height="789" alt="Screenshot 2026-09-25 at 5 12 41 PM" src="https://github.com/user-attachments/assets/64d7007f-cfaf-4258-bb2b-0c613e4671ea" />  |
+| If your repo is private, add me (krpopp) as a collaborator)  | <img width="999" height="549" alt="Screenshot 2026-09-25 at 5 13 04 PM" src="https://github.com/user-attachments/assets/721f7440-1278-43ff-b78a-3bca3d759b0e" />  |
+| Clone the project to a local repo on your computer. Make sure you know where you put the folder. Do not put the folder in a cloud synced folder or drive (ex: OneDrive or iCloud)  | <img width="954" height="778" alt="Screenshot 2026-09-25 at 5 13 21 PM" src="https://github.com/user-attachments/assets/5bb5afb5-fd30-4eb7-aa61-b3982f4b902d" />  |
+| Put your project in the cloned folder. Going forward, only work in the new, version control enabled folder!  | <img width="695" height="398" alt="repo" src="https://github.com/user-attachments/assets/b615b882-7385-4912-be9e-b943838f5685" />  |
+| Commit your project changes. | <img width="1002" height="784" alt="Screenshot 2026-09-25 at 5 22 05 PM" src="https://github.com/user-attachments/assets/2e060bc0-ac8d-4aef-85de-62d6180797ea" /> |
+| Push your project changes. | <img width="947" height="327" alt="Screenshot 2026-09-25 at 5 22 10 PM" src="https://github.com/user-attachments/assets/eae88a26-0296-420f-926e-030d3e706eb2" />  |
+| You should be able to see your project files in the remote repo. This URL is what you send me.  | <img width="1018" height="518" alt="Screenshot 2026-09-25 at 5 22 20 PM" src="https://github.com/user-attachments/assets/8be1eac6-9156-4f5e-92fc-98640cbd92a5" />  |
+
