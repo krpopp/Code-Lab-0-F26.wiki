@@ -23,3 +23,15 @@ Upload the changed files to the remote repo.
 ### Making a repo
 _You can also do this from Github Desktop, but I like to doing it from the website._
 
+1. Create a new repo from the Github website.
+  a. Add a name, if the repo is public or private and the Unity .gitignore
+  b. If your repo is private, add me (krpopp) as a collaborator)
+  c. This page's URL is what you'll give to me for your homework
+2. Clone the project to a local repo on your computer.
+  a. Make sure you know where you put the folder.
+  b. Do not put the folder in a cloud synced folder or drive (ex: OneDrive or iCloud)
+3. Put your project in the cloned folder.
+  a. Going forward, only work in the new, version control enabled folder!
+4. Commit your project changes.
+5. Push your project changes.
+
