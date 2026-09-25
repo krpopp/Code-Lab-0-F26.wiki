@@ -25,7 +25,7 @@ _You can also do this from Github Desktop, but I like to doing it from the websi
 
 | Step | Screenshot |
 | ------------- | ------------- |
-| Create a new repo from the Github website.  | <img width="349" height="203" alt="Screenshot 2026-09-25 at 5 12 21 PM" src="https://github.com/user-attachments/assets/ca043801-90c8-4fdd-9462-b6ed4c1d4775" />⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀    |
+| Create a new repo from the Github website.  | <img width="349" height="203" alt="Screenshot 2026-09-25 at 5 12 21 PM" src="https://github.com/user-attachments/assets/ca043801-90c8-4fdd-9462-b6ed4c1d4775" />⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀  ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀    |
 | Add a name.<br /><br />Set if the repo is public or private<br /><br />Include the Unity .gitignore  | <img width="898" height="789" alt="Screenshot 2026-09-25 at 5 12 41 PM" src="https://github.com/user-attachments/assets/64d7007f-cfaf-4258-bb2b-0c613e4671ea" />  |
 | For a private repo add me (krpopp) as a collaborator.  | <img width="999" height="549" alt="Screenshot 2026-09-25 at 5 13 04 PM" src="https://github.com/user-attachments/assets/721f7440-1278-43ff-b78a-3bca3d759b0e" />  |
 | Clone the project to a local repo on your computer.<br /><br />Make sure you know where you put the folder.<br /><br />Do not put the folder in a cloud synced folder or drive (ex: OneDrive or iCloud)  | <img width="954" height="778" alt="Screenshot 2026-09-25 at 5 13 21 PM" src="https://github.com/user-attachments/assets/5bb5afb5-fd30-4eb7-aa61-b3982f4b902d" />  |
