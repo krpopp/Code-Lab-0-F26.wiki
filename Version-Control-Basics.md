@@ -1,4 +1,4 @@
-## ???
+# ???
 Version control keeps track of our project's changes over time. This does a few things for us:
 * Can return to earlier version of your project if something breaks or is lost
 * Can better collaborate on a digital game
@@ -6,7 +6,7 @@ Version control keeps track of our project's changes over time. This does a few 
 
 I'll be updating this page as we add more terms and tools to our practice.
 
-## Key terms
+# Key terms
 ### Repository (Repo)
 Location your project is stored.
 ### Local Repository
@@ -18,7 +18,7 @@ Lock in changes you've made to your project on your local repo.
 ### Push
 Upload the changed files to the remote repo.
 
-## How to use it for this class
+# How to use it for this class
 
 ### Making a repo
 _You can also do this from Github Desktop, but I like to doing it from the website._
