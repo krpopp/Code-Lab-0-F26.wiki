@@ -1,6 +1,8 @@
 ### Slides
 * [Week 0](https://docs.google.com/presentation/d/1tzJ0LsdDBfW6Yhn11Px5fF0ufU7PFkfi0lWt6kBtfi4/edit?usp=sharing)
 * [Week 1](https://docs.google.com/presentation/d/195sLaHGRj0P7bYbWML8UdcYgCO9hUkUCBB9fRCgrQSk/edit?usp=sharing)
+* [Week 2](https://docs.google.com/presentation/d/1zx5cdcDAy7Na9VKnqyiTI3pUJ7GgRwxhvEJuRND_sJA/edit?usp=sharing)
+* [Week 3](https://docs.google.com/presentation/d/19LCtP_9LqWNuzyoV4-lpcQcMu6ByUlLXNyITmVV3zTg/edit?usp=sharing)
 
 ***
 
