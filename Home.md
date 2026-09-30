@@ -1,18 +1,18 @@
-# Week 2: September 24
-### Topic: Space Race, Unity
-* Version Control
+# Week 4: October 1
+### Topic: Spawning Objects
+* Version control check in
 * Unity 
-  * Input
-  * Transform position
-  * Triggers
+  * Timers
+  * Spawning game objects
+  * Triggers and collisions
   * UI
 * Homework
 
 ### Due today:
-* [Unity City](https://github.com/krpopp/Code-Lab-0-F26/wiki/Game-2:-Unity-City)
+* [Unity City](https://github.com/krpopp/Code-Lab-0-F26/wiki/Game-3:-Unity-Dodger)
 
 ### Due next week:
-* [Unity Dodger](https://github.com/krpopp/Code-Lab-0-F26/wiki/Game-3:-Unity-Dodger)
+* Nothing!
 
 ***
 
