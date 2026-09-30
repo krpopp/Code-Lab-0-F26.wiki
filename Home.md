@@ -9,7 +9,7 @@
 * Homework
 
 ### Due today:
-* [Unity City](https://github.com/krpopp/Code-Lab-0-F26/wiki/Game-3:-Unity-Dodger)
+* [Unity Dodger](https://github.com/krpopp/Code-Lab-0-F26/wiki/Game-3:-Unity-Dodger)
 
 ### Due next week:
 * Nothing!
