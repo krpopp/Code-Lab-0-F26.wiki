@@ -6,7 +6,7 @@
   * Spawning game objects
   * Triggers and collisions
   * UI
-* Homework
+  * Requests
 
 ### Due today:
 * [Unity Dodger](https://github.com/krpopp/Code-Lab-0-F26/wiki/Game-3:-Unity-Dodger)
