@@ -13,7 +13,7 @@
 * Nothing!
 
 ### Due next week:
-* [Hidden Object Game](https://github.com/krpopp/Code-Lab-0-F26/wiki/Game-4)
+* [Hidden Object Game](https://github.com/krpopp/Code-Lab-0-F26/wiki/Game-4:-Hidden-Objects)
 
 ***
 
