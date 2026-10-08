@@ -1,18 +1,19 @@
-# Week 4: October 1
-### Topic: Spawning Objects
-* Version control check in
-* Unity 
-  * Timers
-  * Spawning game objects
-  * Triggers and collisions
-  * UI
-  * Requests
+# Week 5: October 8
+### Topic: Breather
+* General check in
+* Review
+  * Variables
+  * Operators
+  * Event functions
+  * Custom methods
+  * Components
+  
 
 ### Due today:
-* [Unity Dodger](https://github.com/krpopp/Code-Lab-0-F26/wiki/Game-3:-Unity-Dodger)
+* Nothing!
 
 ### Due next week:
-* Nothing!
+* Collecting Game
 
 ***
 
