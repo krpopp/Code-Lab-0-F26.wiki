@@ -19,8 +19,7 @@ Your game must include the following features:
 * Includes all the features outlined in the prompt.
 
 ### 9 : Liveliness 
-* At least 1 sprite should animate, going between two different animation sequences based on certain conditions.
-  * For example: the player sprite could have an idle animation and walk animation. 
+* At least 1 sprite should animate
 
 ### 10 : Ranking
 * List out the top 5 scores (or less than 5 if the player hasn't gone 5 rounds yet) from the play session.
