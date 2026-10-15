@@ -5,6 +5,7 @@
   * Game managers
   * Arrays
   * 2D animation
+  * (If time) Player prefs
 * Homework
   
 
@@ -12,7 +13,7 @@
 * [Hidden Object Game](https://github.com/krpopp/Code-Lab-0-F26/wiki/Game-4:-Hidden-Objects)
 
 ### Due next week:
-* High Score Game
+* [High Score Game](https://github.com/krpopp/Code-Lab-0-F26/wiki/Game-5:-High-Score-Game)
 
 ***
 
