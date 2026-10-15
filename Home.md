@@ -1,19 +1,18 @@
-# Week 5: October 8
-### Topic: Breather
-* General check in
-* Review
-  * Variables
-  * Operators
-  * Event functions
-  * Custom methods
-  * Components
+# Week 5: October 15
+### Topic: Managing Game Objects
+* Homework share
+* New stuff
+  * Game managers
+  * Arrays
+  * 2D animation
+* Homework
   
 
 ### Due today:
-* Nothing!
+* [Hidden Object Game](https://github.com/krpopp/Code-Lab-0-F26/wiki/Game-4:-Hidden-Objects)
 
 ### Due next week:
-* [Hidden Object Game](https://github.com/krpopp/Code-Lab-0-F26/wiki/Game-4:-Hidden-Objects)
+* High Score Game
 
 ***
 
