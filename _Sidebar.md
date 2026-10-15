@@ -13,6 +13,7 @@
 * [Game 2](https://github.com/krpopp/Code-Lab-0-F26/wiki/Game-2:-Unity-City)
 * [Game 3](https://github.com/krpopp/Code-Lab-0-F26/wiki/Game-3:-Unity-Dodger)
 * [Game 4](https://github.com/krpopp/Code-Lab-0-F26/wiki/Game-4:-Hidden-Objects)
+* [Game 5](https://github.com/krpopp/Code-Lab-0-F26/wiki/Game-5:-High-Score-Game)
 
 ***
 
