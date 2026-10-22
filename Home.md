@@ -1,19 +1,21 @@
-# Week 5: October 15
-### Topic: Managing Game Objects
+# Week 6: October 22
+### Topic: Manipulating the transform
 * Homework share
-* New stuff
-  * Game managers
+* Old stuff
   * Arrays
   * 2D animation
-  * (If time) Player prefs
-* Homework
+* New stuff
+  * Animation states
+  * Transform manipulation
+* Requests
+
   
 
 ### Due today:
-* [Hidden Object Game](https://github.com/krpopp/Code-Lab-0-F26/wiki/Game-4:-Hidden-Objects)
+* [High Score Game](https://github.com/krpopp/Code-Lab-0-F26/wiki/Game-5:-High-Score-Game)
 
 ### Due next week:
-* [High Score Game](https://github.com/krpopp/Code-Lab-0-F26/wiki/Game-5:-High-Score-Game)
+* Nothing!
 
 ***
 
