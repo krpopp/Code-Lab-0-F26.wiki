@@ -1,4 +1,4 @@
-# Week 6: October 22
+# Week 7: October 22
 ### Topic: Manipulating the transform
 * Homework share
 * Old stuff
