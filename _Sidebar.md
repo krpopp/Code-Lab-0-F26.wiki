@@ -6,6 +6,7 @@
 * [Week 4](https://docs.google.com/presentation/d/1NxkhDycRMoKhrNJ0C5dY9HNG8vDe4b02ukQyr_aebh4/edit?usp=sharing)
 * [Week 5](https://docs.google.com/presentation/d/1BY8sjzR1eyKPjhAAv-mOWI3PPXJzq8rvODUYlfPU_jo/edit?usp=sharing)
 * [Week 6](https://docs.google.com/presentation/d/1qqWbm7LZ9OpzpAOVBvvbliw8X7-qqrw3v-h9nLLxFs4/edit?usp=sharing)
+* [Week 7](https://docs.google.com/presentation/d/17qPLTq7Gbbosd8xqwPuy0EpXjLScmoNEwLIcvzp1dIo/edit?usp=sharing)
 
 ***
 
