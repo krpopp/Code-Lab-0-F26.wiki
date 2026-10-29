@@ -6,7 +6,6 @@
 * New stuff
   * Forces
   * Joints
-* Requests
 
 ### Due today:
 * Nothing!
