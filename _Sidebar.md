@@ -7,6 +7,7 @@
 * [Week 5](https://docs.google.com/presentation/d/1BY8sjzR1eyKPjhAAv-mOWI3PPXJzq8rvODUYlfPU_jo/edit?usp=sharing)
 * [Week 6](https://docs.google.com/presentation/d/1qqWbm7LZ9OpzpAOVBvvbliw8X7-qqrw3v-h9nLLxFs4/edit?usp=sharing)
 * [Week 7](https://docs.google.com/presentation/d/17qPLTq7Gbbosd8xqwPuy0EpXjLScmoNEwLIcvzp1dIo/edit?usp=sharing)
+* [Week 8](https://docs.google.com/presentation/d/1j3YUj66MO8TEc3d5qDAMm8TQVODAPx_KDIKWYzKD-PU/edit?usp=sharing)
 
 ***
 
@@ -16,6 +17,7 @@
 * [Game 3](https://github.com/krpopp/Code-Lab-0-F26/wiki/Game-3:-Unity-Dodger)
 * [Game 4](https://github.com/krpopp/Code-Lab-0-F26/wiki/Game-4:-Hidden-Objects)
 * [Game 5](https://github.com/krpopp/Code-Lab-0-F26/wiki/Game-5:-High-Score-Game)
+* [Game 6](https://github.com/krpopp/Code-Lab-0-F26/wiki/Game-6:-Platformer)
 
 ***
 
