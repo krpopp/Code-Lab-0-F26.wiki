@@ -11,7 +11,7 @@
 * Nothing!
 
 ### Due next week:
-* Platformer Level
+* [Platformer](https://github.com/krpopp/Code-Lab-0-F26/wiki/Game-6:-Platformer)
 
 ***
 
