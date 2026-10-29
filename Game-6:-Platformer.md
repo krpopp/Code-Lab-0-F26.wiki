@@ -32,4 +32,4 @@ Your game must include the following features:
 
 
 ## Turning it in:
-[Game 6 Form](https://forms.gle/562NWgdUmW3esTc7A)
+[Game 6 Form](https://forms.gle/h6xMw8eKXf85gJAMA)
