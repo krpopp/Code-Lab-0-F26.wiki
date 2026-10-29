@@ -13,6 +13,7 @@ Your game must include the following features:
 * There should be hazards throughout the level which cause the level to reset when the player touches them.
   * Examples: holes (falling off the level), spikes, lava, etc.
   * At least one of these hazards should use a physics joint component (hinge joint, spring joint etc.)
+* The camera should follow the player.
 
 ## Grade Ranks:
 ### 8 : Basic
