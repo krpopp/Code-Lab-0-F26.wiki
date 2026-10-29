@@ -1,21 +1,18 @@
-# Week 7: October 22
-### Topic: Manipulating the transform
-* Homework share
+# Week 8: October 29
+### Topic: Physics (2D)
 * Old stuff
-  * Arrays
-  * 2D animation
+  * Colliders
+  * Rigidbodies
 * New stuff
-  * Animation states
-  * Transform manipulation
+  * Forces
+  * Joints
 * Requests
 
-  
-
 ### Due today:
-* [High Score Game](https://github.com/krpopp/Code-Lab-0-F26/wiki/Game-5:-High-Score-Game)
+* Nothing!
 
 ### Due next week:
-* Nothing!
+* Platformer Level
 
 ***
 
