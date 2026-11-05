@@ -2,6 +2,10 @@
 ## Prompt
 Create a bowling game in Unity.
 
+You will be working with a partner in the same repo! Each of you should have your own branch that you commit and push to. 
+
+Do not touch the main branch.
+
 Your game must include the following features:
 * The game should be in 3D (perspective camera, 3D physics, meshes)
 * The scene should be setup as a [bowling lane](https://strikersfs.com/wp-content/uploads/2024/10/480_F_97340847_wTkkYrabMoH1LcVPodYzK8J6UAdvb4lO.jpg) (main lane, gutters on the side, pins at the end)
