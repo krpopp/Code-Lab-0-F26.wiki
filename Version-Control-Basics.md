@@ -17,6 +17,12 @@ Copy of your project stored on a server or network.
 Lock in changes you've made to your project on your local repo.
 ### Push
 Upload the changed files to the remote repo.
+### Clone
+Download a remote repository to your computer for the first time.
+### Pull
+Download the most recent changes on the remote repo to your local repo.
+### Branch
+A 'line' of a project that is using version control. By default, you have one branch (main), but you can make more branches. Changes made to one branch do not show up in other branches until you merge. 
 
 # How to use it for this class
 
