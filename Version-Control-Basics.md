@@ -39,4 +39,5 @@ _You can also do this from Github Desktop, but I like to doing it from the websi
 | Commit your project changes. | <img width="1002" height="784" alt="Screenshot 2026-09-25 at 5 22 05 PM" src="https://github.com/user-attachments/assets/2e060bc0-ac8d-4aef-85de-62d6180797ea" /> |
 | Push your project changes. | <img width="947" height="327" alt="Screenshot 2026-09-25 at 5 22 10 PM" src="https://github.com/user-attachments/assets/eae88a26-0296-420f-926e-030d3e706eb2" />  |
 | You should be able to see your project files in the remote repo.<br /><br />This URL is what you send me.  | <img width="1018" height="518" alt="Screenshot 2026-09-25 at 5 22 20 PM" src="https://github.com/user-attachments/assets/8be1eac6-9156-4f5e-92fc-98640cbd92a5" />  |
+| Before you start working, make sure you're on the right branch (usually your branch, in this class) and "fetch" and "pull". <br /><br />This URL is what you send me.  |  <img width="638" height="521" alt="Screenshot 2026-11-05 at 5 08 34 PM" src="https://github.com/user-attachments/assets/b34d44c2-ab2a-4651-9cd4-0aa7f1e67421" /> |
 
