@@ -1,17 +1,17 @@
-# Week 8: October 29
-### Topic: Physics (2D)
+# Week 9: November 5
+### Topic: Physics (3D)
 * Old stuff
-  * Colliders
-  * Rigidbodies
+  * Functions
+  * Physics
 * New stuff
-  * Forces
-  * Joints
+  * Raycasting
+  * Working in a shared repo
 
 ### Due today:
-* Nothing!
+* [Platformer](https://github.com/krpopp/Code-Lab-0-F26/wiki/Game-6:-Platformer)
 
 ### Due next week:
-* [Platformer](https://github.com/krpopp/Code-Lab-0-F26/wiki/Game-6:-Platformer)
+* [Bowling](https://github.com/krpopp/Code-Lab-0-F26/wiki/Game-7:-Pinball)
 
 ***
 
