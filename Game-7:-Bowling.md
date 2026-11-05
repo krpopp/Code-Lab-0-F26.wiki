@@ -31,3 +31,5 @@ Your game must include the following features:
 
 ## Turning it in:
 [Game 7 Form](https://docs.google.com/forms/d/e/1FAIpQLSeyrL4UBpvg4MlQLxO3EewBIKsXpRedtMwUkMUE3U4mdmmtXA/viewform?usp=publish-editor)
+
+Both of your should fill out the form with the same URL.
