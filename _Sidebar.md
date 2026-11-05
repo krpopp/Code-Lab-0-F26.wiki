@@ -19,7 +19,7 @@
 * [Game 4](https://github.com/krpopp/Code-Lab-0-F26/wiki/Game-4:-Hidden-Objects)
 * [Game 5](https://github.com/krpopp/Code-Lab-0-F26/wiki/Game-5:-High-Score-Game)
 * [Game 6](https://github.com/krpopp/Code-Lab-0-F26/wiki/Game-6:-Platformer)
-* [Game 7](https://github.com/krpopp/Code-Lab-0-F26/wiki/Game-7:-Pinball)
+* [Game 7](https://github.com/krpopp/Code-Lab-0-F26/wiki/Game-7:-Bowling)
 
 ***
 
