@@ -11,7 +11,7 @@
 * [Platformer](https://github.com/krpopp/Code-Lab-0-F26/wiki/Game-6:-Platformer)
 
 ### Due next week:
-* [Bowling](https://github.com/krpopp/Code-Lab-0-F26/wiki/Game-7:-Pinball)
+* [Bowling](https://github.com/krpopp/Code-Lab-0-F26/wiki/Game-7:-Bowling)
 
 ***
 
