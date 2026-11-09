@@ -1,17 +1,18 @@
-# Week 9: November 5
-### Topic: Physics (3D)
+# Week 10: November 12
+### Topic: Data 'n Strings
 * Old stuff
-  * Functions
-  * Physics
-* New stuff
   * Raycasting
-  * Working in a shared repo
+  * Arrays
+* New stuff
+  * Lists
+  * Loops
+  * Strings
 
 ### Due today:
-* [Platformer](https://github.com/krpopp/Code-Lab-0-F26/wiki/Game-6:-Platformer)
+* [Bowling](https://github.com/krpopp/Code-Lab-0-F26/wiki/Game-7:-Bowling)
 
 ### Due next week:
-* [Bowling](https://github.com/krpopp/Code-Lab-0-F26/wiki/Game-7:-Bowling)
+* Nothing!
 
 ***
 
