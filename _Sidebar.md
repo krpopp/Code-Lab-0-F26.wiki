@@ -21,6 +21,7 @@
 * [Game 5](https://github.com/krpopp/Code-Lab-0-F26/wiki/Game-5:-High-Score-Game)
 * [Game 6](https://github.com/krpopp/Code-Lab-0-F26/wiki/Game-6:-Platformer)
 * [Game 7](https://github.com/krpopp/Code-Lab-0-F26/wiki/Game-7:-Bowling)
+* [Game 8](https://github.com/krpopp/Code-Lab-0-F26/wiki/Game-8:-Project-Redux-1)
 
 ***
 
