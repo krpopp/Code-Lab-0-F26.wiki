@@ -10,7 +10,6 @@ Your game must include the following features:
 * You should have two different kinds of hazards:
   * Some hazards should move in one direction and upon reaching an end point return to their starting position.
   * Some hazards should move back and forth between two points.
-* If the player reaches the end of the screen, they should reset their position.
 
 ## Grade Ranks:
 ### 8 : Basic
