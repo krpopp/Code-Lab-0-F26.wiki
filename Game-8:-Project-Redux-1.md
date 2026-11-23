@@ -14,6 +14,7 @@ Your game must implement features using the following technical requirements:
 * The player game object should manage: movement, collisions/overlapping
 * The level 8 hazards should derive their behavior from a single script
 * Game manager object/script that: creates all hazards procedurally with a for loop (generates them at the beginning of the game) and tracks all hazards in an array 
+* Try to utilize custom functions to organize your code by feature or logic
 
 ## Grade Ranks:
 ### 8 : Basic
