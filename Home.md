@@ -1,18 +1,14 @@
-# Week 10: November 12
-### Topic: Data 'n Strings
-* Old stuff
-  * Raycasting
-  * Arrays
-* New stuff
-  * Lists
-  * Loops
-  * Strings
+# Week 12: December 3
+### Topic: Review
+* Hi!
+* Super review jam
+* Homework
 
 ### Due today:
-* [Bowling](https://github.com/krpopp/Code-Lab-0-F26/wiki/Game-7:-Bowling)
+* [Project Redux 1](https://github.com/krpopp/Code-Lab-0-F26/wiki/Game-8:-Project-Redux-1)
 
 ### Due next week:
-* Nothing!
+* [Project Redux 2](https://github.com/krpopp/Code-Lab-0-F26/wiki/Game-9:-Project-Redux-2)
 
 ***
 
