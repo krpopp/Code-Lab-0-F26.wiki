@@ -10,6 +10,7 @@
 * [Week 8](https://docs.google.com/presentation/d/1j3YUj66MO8TEc3d5qDAMm8TQVODAPx_KDIKWYzKD-PU/edit?usp=sharing)
 * [Week 9](https://docs.google.com/presentation/d/1-6X9Qbm5DlB98f78Ao0wTa8Y7qnhWh6GAKRhJDlcyLo/edit?usp=sharing)
 * [Week 10](https://docs.google.com/presentation/d/1leTiDrxO_XiCEXvYVhl773g6iJLiphESzDs92cFnHRg/edit?usp=sharing)
+* [Week 12](https://docs.google.com/presentation/d/1zJFKbSMHMe-nm-8A-FD91qkSzqEc9tUx0aA76iHJUhc/edit?usp=sharing)
 
 ***
 
