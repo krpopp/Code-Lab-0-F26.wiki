@@ -1,4 +1,4 @@
-## In progress due: 12/9
+## In progress due: 12/9 (in class)
 ## Final due: 12/11
 ## Prompt
 Re-make any of your Unity games from this class, but better. There are no requirements for individual assignments; your goal is to take your original game and improve both the code and the experience. However, I do have suggestions if you're stumped about what to do next.
