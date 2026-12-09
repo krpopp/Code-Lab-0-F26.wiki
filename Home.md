@@ -1,14 +1,16 @@
-# Week 12: December 3
-### Topic: Review
-* Hi!
-* Super review jam
-* Homework
+# Week 13: December 10
+### Topic: Review, Goodbye World
+* Code review
+* Paired code review
+* 2-3 group code review
+* Class post-mortem
+* Homework help
 
 ### Due today:
-* [Project Redux 1](https://github.com/krpopp/Code-Lab-0-F26/wiki/Game-8:-Project-Redux-1)
+* [Project Redux 2 In progress](https://github.com/krpopp/Code-Lab-0-F26/wiki/Game-9:-Project-Redux-2)
 
-### Due next week:
-* [Project Redux 2](https://github.com/krpopp/Code-Lab-0-F26/wiki/Game-9:-Project-Redux-2)
+### Due 12/11:
+* [Project Redux 2 Final](https://github.com/krpopp/Code-Lab-0-F26/wiki/Game-9:-Project-Redux-2)
 
 ***
 
